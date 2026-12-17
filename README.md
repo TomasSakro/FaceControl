@@ -2,8 +2,6 @@
 
 Kompiuterio valdymas veidu, be rankų. Pelės žymeklį vedi galva, o spaudi mirktelėjimu. Veikia tiesiog naršyklėje.
 
-**Išbandyk:** https://sakro.lt/facecontrol/
-
 ## Kaip veikia
 
 - Atidarius puslapį kamera ir veido sekimas pasileidžia patys (naršyklė pirmą kartą paprašys leidimo naudoti kamerą).
